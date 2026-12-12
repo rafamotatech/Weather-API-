@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Weather API | Dashboard</title>
+
+    <!-- Conexão com o CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+    <main class="dashboard">
+
+        <header class="header">
+            <div class="brand">
+                <span class="brand-icon">☁</span>
+                <h1>Weather<span>API</span></h1>
+            </div>
+
+            <div class="header-info">
+                <span class="status-dot"></span>
+                <span>Monitoramento climático</span>
+            </div>
+        </header>
+
+        <section class="welcome">
+            <div>
+                <p class="eyebrow">PAINEL METEOROLÓGICO</p>
+                <h2>Clima em tempo real</h2>
+                <p class="subtitle">
+                    Acompanhe as condições climáticas da sua região.
+                </p>
+            </div>
+
+            <div class="location">
+                <span>📍</span>
+                <span id="cidade">São Paulo, SP</span>
+            </div>
+        </section>
+
+        <section class="weather-card">
+            <div class="weather-main">
+                <div>
+                    <p class="card-label">TEMPERATURA ATUAL</p>
+                    <h2 id="temperatura">--°C</h2>
+                    <p id="condicao">Carregando informações...</p>
+                </div>
+
+                <div class="weather-icon" aria-hidden="true">🌤️</div>
+            </div>
+
+            <div class="weather-footer">
+                <span>🌡️ Sensação térmica</span>
+                <strong id="sensacao">--°C</strong>
+            </div>
+        </section>
+
+        <section class="metrics">
+
+            <article class="metric-card">
+                <span class="metric-icon">💧</span>
+                <p>Umidade</p>
+                <h3 id="umidade">--%</h3>
+            </article>
+
+            <article class="metric-card">
+                <span class="metric-icon">💨</span>
+                <p>Velocidade do vento</p>
+                <h3 id="vento">-- km/h</h3>
+            </article>
+
+            <article class="metric-card">
+                <span class="metric-icon">🌧️</span>
+                <p>Probabilidade de chuva</p>
+                <h3 id="chuva">--</h3>
+            </article>
+
+        </section>
+
+        <section class="statistics">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">ANÁLISE DOS REGISTROS</p>
+                    <h2>Estatísticas climáticas</h2>
+                </div>
+
+                <span class="section-icon">📊</span>
+            </div>
+
+            <div class="stats-grid">
+
+                <article class="stat-card">
+                    <p>Temperatura média</p>
+                    <h3 id="media-temperatura">--°C</h3>
+                </article>
+
+                <article class="stat-card">
+                    <p>Temperatura máxima</p>
+                    <h3 id="max-temperatura">--°C</h3>
+                </article>
+
+                <article class="stat-card">
+                    <p>Temperatura mínima</p>
+                    <h3 id="min-temperatura">--°C</h3>
+                </article>
+
+                <article class="stat-card">
+                    <p>Total de registros</p>
+                    <h3 id="total-registros">--</h3>
+                </article>
+
+            </div>
+        </section>
+
+        <footer class="footer">
+            <p>Weather API · Desenvolvido com Python, Flask e Open-Meteo</p>
+            <span id="ultima-atualizacao">
+                Aguardando atualização...
+            </span>
+        </footer>
+
+    </main>
+
+    <!-- Conexão com o JavaScript -->
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+</html>
