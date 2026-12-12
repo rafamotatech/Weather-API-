@@ -26,6 +26,7 @@ O projeto consome dados meteorológicos em tempo real, apresenta as informaçõe
 ## 🛠️ Tecnologias utilizadas
 
 **Backend**
+
 - Python
 - Flask
 - Requests
